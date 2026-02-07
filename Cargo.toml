@@ -1,0 +1,142 @@
+[package]
+name = "ember"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+freecs = "1.5"
+crossterm = "0.29"
+serde = { version = "1.0", features = ["derive"] }
+rand = "0.9"
+
+[[example]]
+name = "snake"
+path = "examples/snake.rs"
+
+[[example]]
+name = "roguelike"
+path = "examples/roguelike.rs"
+
+[[example]]
+name = "space_invaders"
+path = "examples/space_invaders.rs"
+
+[[example]]
+name = "breakout"
+path = "examples/breakout.rs"
+
+[[example]]
+name = "flappy_bird"
+path = "examples/flappy_bird.rs"
+
+[[example]]
+name = "frogger"
+path = "examples/frogger.rs"
+
+[[example]]
+name = "tetris"
+path = "examples/tetris.rs"
+
+[[example]]
+name = "pong"
+path = "examples/pong.rs"
+
+[[example]]
+name = "asteroids"
+path = "examples/asteroids.rs"
+
+[[example]]
+name = "minesweeper"
+path = "examples/minesweeper.rs"
+
+[[example]]
+name = "game_of_life"
+path = "examples/game_of_life.rs"
+
+[[example]]
+name = "puzzle_2048"
+path = "examples/puzzle_2048.rs"
+
+[[example]]
+name = "typing_game"
+path = "examples/typing_game.rs"
+
+[[example]]
+name = "sokoban"
+path = "examples/sokoban.rs"
+
+[[example]]
+name = "text_adventure"
+path = "examples/text_adventure.rs"
+
+[[example]]
+name = "tower_defense"
+path = "examples/tower_defense.rs"
+
+[[example]]
+name = "platformer"
+path = "examples/platformer.rs"
+
+[[example]]
+name = "wasteland"
+path = "examples/wasteland.rs"
+
+[[example]]
+name = "wordle"
+path = "examples/wordle.rs"
+
+[[example]]
+name = "lemonade"
+path = "examples/lemonade.rs"
+
+[[example]]
+name = "rhythm"
+path = "examples/rhythm.rs"
+
+[[example]]
+name = "pacman"
+path = "examples/pacman.rs"
+
+[[example]]
+name = "bomberman"
+path = "examples/bomberman.rs"
+
+[[example]]
+name = "bullet_hell"
+path = "examples/bullet_hell.rs"
+
+[[example]]
+name = "match3"
+path = "examples/match3.rs"
+
+[[example]]
+name = "solitaire"
+path = "examples/solitaire.rs"
+
+[[example]]
+name = "chess"
+path = "examples/chess.rs"
+
+[[example]]
+name = "hex_strategy"
+path = "examples/hex_strategy.rs"
+
+[[example]]
+name = "deck_builder"
+path = "examples/deck_builder.rs"
+
+[[example]]
+name = "colony"
+path = "examples/colony.rs"
+
+[[example]]
+name = "doom"
+path = "examples/doom.rs"
+
+[[example]]
+name = "bouncing_balls"
+path = "examples/bouncing_balls.rs"
+
+[[example]]
+name = "pathfinding_demo"
+path = "examples/pathfinding_demo.rs"
