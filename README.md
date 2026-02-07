@@ -7,7 +7,7 @@
 
 <p align="center"><strong>A terminal game engine for Rust, powered by an ECS architecture.</strong></p>
 
-Ember turns your terminal into a game console. It provides an entity-component-system world, a double-buffered character renderer, collision detection, pathfinding, particles, tweens, UI widgets, and a state machine &mdash; everything you need to build games that run in any terminal.
+Ember turns your terminal into a game console. It provides an entity-component-system world, a double-buffered character renderer, collision detection, pathfinding, particles, tweens, UI widgets, a state machine, and everything else you need to build games that run in any terminal.
 
 ## Features
 
